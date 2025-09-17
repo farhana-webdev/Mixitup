@@ -1,0 +1,48 @@
+/* All common CSS Start ---->>>>. */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline: 0;
+  font-family: "Lato", sans-serif;
+}
+ul,
+ol {
+  list-style-type: none;
+}
+a {
+  text-decoration: none;
+  display: inline-block;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+  line-height: 0.8;
+}
+/* All common CSS END ==============================> */
+#mixiUpPart {
+  padding: 100px 0;
+}
+/* from chat gpt start from here */
+.btn-success {
+  border-radius: 20px;
+  padding: 6px 18px;
+  margin: 5px;
+  transition: 0.3s;
+}
+
+.btn-success:hover {
+  background: #f19ef1;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+body {
+  background: linear-gradient(135deg, #1d2b64, #f8cdda);
+
+  color: #fff;
+}
